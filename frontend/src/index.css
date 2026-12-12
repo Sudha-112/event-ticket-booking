@@ -1,0 +1,7 @@
+@import "tailwindcss";
+body { @apply bg-slate-100 text-indigo-950; }
+@layer components {
+  .input { @apply w-full min-w-0 rounded-md border border-slate-300 bg-white px-3 py-2; }
+  .btn { @apply rounded-md bg-indigo-800 px-4 py-2 font-semibold text-white hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-slate-400; }
+  .link { @apply font-medium text-indigo-800 underline; }
+}
