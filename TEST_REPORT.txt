@@ -3,36 +3,36 @@
 > node --test --experimental-test-coverage
 
 TAP version 13
-# (node:854) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (node:513) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: register, login and protected routes
 ok 1 - register, login and protected routes
   ---
-  duration_ms: 554.083083
+  duration_ms: 564.146283
   type: 'test'
   ...
-# (node:866) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (node:525) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: booking rules and cancellation
 ok 2 - booking rules and cancellation
   ---
-  duration_ms: 500.956217
+  duration_ms: 490.713199
   type: 'test'
   ...
-# (node:878) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (node:537) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: event CRUD, unique code, search and add seats
 ok 3 - event CRUD, unique code, search and add seats
   ---
-  duration_ms: 476.070434
+  duration_ms: 463.721264
   type: 'test'
   ...
-# (node:890) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (node:549) ExperimentalWarning: SQLite is an experimental feature and might change at any time
 # (Use `node --trace-warnings ...` to show where the warning was created)
 # Subtest: test/helper.js
 ok 4 - test/helper.js
   ---
-  duration_ms: 122.797292
+  duration_ms: 114.110672
   type: 'test'
   ...
 1..4
@@ -43,7 +43,7 @@ ok 4 - test/helper.js
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 2141.622597
+# duration_ms 2159.376726
 # start of coverage report
 # ------------------------------------------------------------------
 # file              | line % | branch % | funcs % | uncovered lines
